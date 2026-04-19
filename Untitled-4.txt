@@ -1,0 +1,23 @@
+Status code:
+2XX series
+200
+201 created
+204 nocontent
+
+4xx series 
+
+400 bad request
+401 autentication
+403 Authorization error
+
+5XX series 
+500 Internal Server error
+503 Service unavailable 
+
+ResponseEntity<?> it is general
+by defult post delete 
+200 fetching get calls
+201
+204
+
+

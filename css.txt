@@ -1,0 +1,205 @@
+different types of css 
+selectors
+color coding 
+text-align
+font weight
+font-family
+===========================
+There are 3 types of css 
+inline css
+internal css 
+external css 
+===========================
+what are different kinds of selectors:
+======================================
+universal selector :
+  * is called universal selector
+  what ever the styles we have applied here , it will applicable to
+  whole body 
+element selector :
+
+id selector
+class selector
+
+color coding :
+===============
+rgb(256,0,0) = red
+rgb(0,256,0) = green
+rgb(0,0,256) = blue
+0 to 256 
+
+
+=======================================
+Front end :
+===========
+   HTML
+   CSS 
+   Javascript
+
+   React
+==============
+Backend
+======
+Core Java 
+Adv Java
+Spring boot 
+Microservices
+===============
+
+DSA classes 
+Data strcutres and Algorithms
+============================
+What is fullform of CSS :
+==========================
+Cascading style sheet 
+
+it will do styling of web page
+colors , background colors , images etc..
+font
+==========================
+House : web page 
+
+pillars and foundation : HTML 
+Will apply some paints and decoration : CSS 
+elctricitry and water logic : Javascript 
+
+4 hrs per week  Java full stack 
+1 daily DSA 
+=================================
+shift + 1 in Vs code 
+alt+ z to format the line 
+=====================
+what is head used 
+for title , metadata and mainly style 
+
+What is body used for :
+  What ever the thing we wanted to display in the
+  page will go for body 
+========================
+What is Inline CSS :
+=========================
+Always inline css will dominate 
+Inline css > internal css 
+
+What are different types colour coding :
+========================================
+colour coding :
+==============
+rgb 
+hexa code 
+===================================
+rgb =>
+rgb(255,0,0) => red colour 
+rgb(0,255,0)=> green colour 
+rgb(0,0,255) => blue color
+==================================
+hexa code will use hexa decimal values
+0 to 9 
+10 -> A 
+11 -> B 
+12 -> C 
+13 -> D 
+14 -> E 
+15 -> F 
+#0000FF
+#00FF00
+#FF0000
+
+coolors.co
+========================
+Selectors :
+============
+Universal selector : (external css )
+element selector:
+p{
+  
+}
+id selector :
+class selector:
+------------------------
+Inline css 
+Internal css 
+External css 
+out of these 3 always inline css will dominate 
+out of internal and external which one is below
+that will be dominating 
+=========================
+text-align:
+===========
+text-align: left,
+text-align:right
+text-align: center
+text-align: start
+text-align: end
+
+english , hindi left tor right
+==============================
+p{
+  font-family: font1,font2,font3
+}
+================================
+we have done text-align , font-family 
+=======================================
+font-weight: 
+font-weight controls the thickness(boldness)
+of the text 
+normal , bold , bolder ,lighter
+
+100 to 900
+===========================================
+text-align 
+font-family
+font-weight 
+font-size
+=========================================
+letter size should be measured in pixels
+1.5em=24px
+em=24/3=48/3=16 px 
+units in css 
+px 
+rem 
+em 
+=========================================
+<!--a img input label button -->
+<!--p div article h1 to h6 semant-->
+=========================================
+display:
+   inline 
+   block 
+   inline-block 
+   none 
+
+position:
+  static 
+  relative 
+  absolute 
+  fixed
+  sticky
+
+  top
+  left
+  right 
+  bottom
+
+
+   
+========================================
+css units:
+
+px
+%
+em 
+rem:root element
+=====================================
+
+justify-content : Space-betwen 
+                  Space-around
+                  Space-evenly
+                  flex-start
+                  flext-end 
+                  centre
+
+
+
+
+

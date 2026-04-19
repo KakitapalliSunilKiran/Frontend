@@ -1,0 +1,48 @@
+What are inline elements and what are block 
+elements
+======================
+inline elements start on same line 
+a, span , img , label , bold , italic 
+
+block elements:
+Which start with a new line 
+h1 to h6
+paragraph tag 
+form
+table 
+article 
+section 
+=====================
+semantic tags :
+===============
+Wipro : site to a finance company 
+if we use Jaws reader for blind people 
+in that case semantic tags will work effectively 
+------------------------------------
+for seo purpose to get the ranking of the website 
+====================================================
+form elements
+===========================
+
+text-align : 5 values 
+font-weight : 
+font-family ; s1, s2, s3
+font-size 
+line-height
+text-decoration
+box model :
+   margin , border , padding , content 
+   element inspector 
+==================================
+text-decoration : underline , overline , linethrough
+line-height: 
+    distance between the lines 
+    how much space lines will take 
+==================================
+margin: if i want to give some space between 2 
+        elements then we will go for margin 
+==============================================
+interview question :
+====================
+    i want to convert a square to circle 
+    how much border radius i should 

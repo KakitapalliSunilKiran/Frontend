@@ -1,0 +1,92 @@
+HTML : Hyper text markup language 
+
+HTML Will be the skelton of Web page 
+HTML is like (Foundation ,pillars slob ) for a building 
+====================================
+ painting , ceilings , wood works  these things comes 
+ css will be giving beauty to the House
+ Css full form (Cascading style sheet)
+==========================================
+ Javascript: will give you the logic to the webpage 
+ this logic will be given by Javascript
+===========================================
+Javascript is front end technology
+Java is a backend technology 
+====================================
+Now in HTML we have multiple tags which will give the skelton 
+for the webpage 
+
+Can you tell me some tags
+
+h1 to h6 header tag
+p tags
+img tag 
+style 
+span
+b 
+header
+link
+i 
+table
+==========================
+What was the extention for the HTML 
+.html
+.py
+.c 
+.cpp
+.Java
+========================
+img , p , h1 to h6 , a 
+===========================
+
+Evening 9 ki
+
+
+React (HTML CSS Javascript)
+
+Java Full Stack developer
+=============================
+Semantic tags:
+=============
+SEO (search engine optimatization)
+to rank the blogs in the higher order we use SEO 
+
+header
+main
+footer
+aside
+nav
+
+===========================================
+img , span , anchor ,
+
+vhjgjhjgjgjhfyufyu
+gvhgjhjhujhujgugyg
+=========================================
+
+Inline elements means which will come in same line by default
+
+anchro , img , span ,i
+
+block elements will come in line by line by default 
+
+div , p , h1 to h6 , ul ,ol ,table 
+=============================================
+
+What is form :
+=============
+An HTML form is used to collect user Input send it server
+
+Examples : 
+1.Login page 
+2.Registration form 
+3.Feed back form 
+4.Search box 
+================================================
+
+
+
+
+
+
+
