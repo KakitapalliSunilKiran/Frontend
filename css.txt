@@ -190,14 +190,77 @@ px
 %
 em 
 rem:root element
-=====================================
+===========================================
+display:
+    block
+    inline 
+    inline-block
+    none 
+    flex 
 
-justify-content : Space-betwen 
+visiblity:hidden 
+============================================
+flex-direction: row  main axis is horizontal
+                column main axis is vertical
+
+justify-content : Space-betwen     main axis
                   Space-around
                   Space-evenly
                   flex-start
                   flext-end 
                   centre
+
+align items : cross axis
+=============================================
+position property
+===================
+static - default position (Top , Right , bottom , left , z-index these properties cannot be applied for static)
+
+relative: element is relative to itself (The top , right , bottom ,left and z index will work)
+
+absolute: position relative to its closest parent , and the closest parent should be non static 
+          
+fixed: positioned relative to browser 
+
+stickey:positioned based on user scroll
+
+
+<div>
+   <div>
+      <div></div>
+   </div>
+</div>
+
+========================================================
+
+div1   div2  div3 div4
+======================================================
+
+Dispay 
+position
+Flex box 
+Media Query, transform , transtion 
+
+Java script - 10 classes 
+React - 30 classes 
+===============================
+September 
+===============================
+
+We will design a div bar from 
+0 to 300px our div colour should be green 
+after 300 px it should be red
+===============================
+Transition 
+When ever we hover or when ever we want a different styles 
+that property is called Transition 
+======================================
+transistion : 2s , 3s
+=================================
+transform: rotate(45deg), translateX , translateY 
+transform: translate(100px,80px)
+
+
 
 
 
