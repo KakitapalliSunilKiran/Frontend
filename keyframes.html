@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.box{
+   width:100px;
+   height:100px;
+   background:red;
+   position: relative;
+   top: 300px;
+   animation-name:moveBox;
+   animation-duration:3s;
+   animation-iteration-count:infinite;
+}
+
+@keyframes moveBox{
+   from{
+      transform:translateX(0px);
+   }
+
+   to{
+      transform:translateX(500px);
+   }
+}
+
+</style>
+</head>
+<body>
+
+<div class="box"></div>
+
+</body>
+</html>

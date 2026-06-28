@@ -1,0 +1,54 @@
+if we want to connect to browser using Java script 
+There are 2 ways 
+1. browser
+2. src tag from 
+=====================================
+== does not check data type 
+=== it will check both content and datatype 
+============================================
+
+String 
+number 
+undefined
+boolean 
+symbol 
+function
+object 
+bigint 
+null 
+
+var let 
+===========================================
+When ever your Javascript program is started 
+There will be 2 phases 
+
+1. Memory phase 
+2. Code execution phases 
+
+in the memory it will scan all the variables 
+and functions 
+and the varibale will be assigned with default 
+undefined value 
+function will be assigned with what with the function 
+body 
+==========================================
+Hosting :
+=============
+Hosting in Javascript referring using the varibale 
+before the execution 
+
+Hosting in Javascript is Javascript behaviour of 
+moving declarations to the top of their scope 
+during compilation(Memory phase) before code 
+execution
+
+difference betwen Variable hosting and function 
+hosting 
+==================================================
+for variable hosting if you use that variable before 
+declaration you will get undefined values 
+after declaration if you use that variable you will get actual 
+
+for function we wont have any Impact
+==================================================
+

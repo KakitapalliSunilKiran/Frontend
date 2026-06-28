@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.circle{
+   width:100px;
+   height:100px;
+   background:blue;
+   border-radius:50%;
+
+   animation:spin 4s infinite;
+   position: relative;
+   top: 400px;
+}
+
+@keyframes spin{
+
+   0%{
+      background:blue;
+      transform:rotate(0deg);
+   }
+
+   50%{
+      background:green;
+      transform:rotate(180deg);
+   }
+
+   100%{
+      background:red;
+      transform:rotate(360deg);
+   }
+}
+
+</style>
+</head>
+<body>
+
+<div class="circle"></div>
+
+</body>
+</html>
