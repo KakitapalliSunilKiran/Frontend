@@ -52,3 +52,31 @@ after declaration if you use that variable you will get actual
 for function we wont have any Impact
 ==================================================
 
+Temporal dead zone 
+
+for let variable the time between hosting and initialization
+===================================
+
+What is closure :
+==================
+A function with its Lexical scope is called closure
+
+in Javascript we can assign a function to a variable 
+and you can return a function from a function
+you can pass as an arguement
+=========================================================
+
+datatypes
+type of
+phases of js 
+execution context 
+call stack 
+types of variables 
+let var const 
+block scope and global scope 
+scope 
+cloosures
+=============================================
+
+
+
