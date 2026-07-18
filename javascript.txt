@@ -78,5 +78,24 @@ scope
 cloosures
 =============================================
 
+Event listners:
+============
+When ever you perform event on the screen 
+click , double clikc , mouse over , mouse away 
+if you want some call back function to execute then we go for 
+eventlistner on that instance 
+
+we can use addEventListner
+
+getElementById --> it will work on particular dom element 
+querySelector --> first matching element 
+
+getElementsByClassName --> HTML Collection of Matching elements it will give 
+querySelectorAll
+
+=============================================
+setTimeOut 
+
+
 
 
